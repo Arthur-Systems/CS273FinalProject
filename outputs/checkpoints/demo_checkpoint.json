@@ -1,0 +1,10 @@
+{
+  "checkpoint_format": "lightweight_demo",
+  "model_name": "resnet18",
+  "num_classes": 3,
+  "class_names": ["low", "medium", "high"],
+  "epoch": 0,
+  "val_macro_f1": 0.0,
+  "val_accuracy": 0.0,
+  "notes": "Lightweight demo checkpoint metadata for notebook/predict pipeline smoke runs. Train with train.py to produce a real model_state_dict checkpoint."
+}

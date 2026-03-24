@@ -1,0 +1,31 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Outputs and data artifacts
+outputs/runs/
+outputs/evaluations/
+outputs/predictions/
+outputs/plots/
+outputs/checkpoints/*.pt
+outputs/checkpoints/*.pth
+outputs/checkpoints/*.ckpt
+!outputs/checkpoints/demo_checkpoint.pt
+!outputs/checkpoints/demo_checkpoint.json
+
+# IDE files
+.idea/
+.vscode/
+.DS_Store

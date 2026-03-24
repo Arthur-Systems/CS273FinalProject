@@ -1,0 +1,42 @@
+project:
+  name: wastefusion
+seed: 42
+
+data:
+  mode: csv
+  root_dir: data/sample_data
+  csv_path: data/sample_data/labels.csv
+  image_col: image_path
+  label_col: label
+  split_col: split
+  class_names: [low, medium, high]
+  image_size: 224
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+  batch_size: 8
+  num_workers: 0
+  augmentation: false
+
+model:
+  name: resnet18
+  pretrained: true
+  freeze_backbone: false
+
+training:
+  device: null
+  epochs: 8
+  optimizer: adamw
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  scheduler: cosine
+  early_stopping_patience: 4
+  gradient_clip_norm: 1.0
+  use_weighted_loss: false
+  save_every_epoch: false
+
+output:
+  root_dir: outputs
+
+experiment:
+  tag: a1_resnet18_noaug_ce
