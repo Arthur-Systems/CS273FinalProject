@@ -6,7 +6,7 @@ pandas==2.3.3
 PyYAML==6.0.3
 jupyter==1.1.1
 seaborn==0.13.2
-Pillow==11.3.0
+Pillow==12.1.1
 tqdm==4.67.1
 pytest==8.4.2
 datasets>=2.19.0,<4.0.0
